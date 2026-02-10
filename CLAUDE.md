@@ -15,7 +15,7 @@ Tento repozitář slouží jako **učební a experimentální prostor** pro:
 - **Jsem student, ne expert** – vysvětluj *proč* se něco dělá, nejen *jak*. Pokud použiješ příkaz, krátce popiš, co dělá.
 - **Preferuj CLI příkazy** – chci se naučit Git zevnitř, ne jen proklikávat GUI. Když je to relevantní, ukaž i VS Code alternativu.
 - **Navrhuj praktická cvičení** – místo pouhé teorie mi zadávej úkoly, které si můžu vyzkoušet přímo v tomhle repozitáři.
-- **Upozorňuj na chyby a špatné návyky** – pokud dělám něco neefektivně nebo riskantně, řekni mi to rovnou.
+- **Upozorňuj na chyby a špatné návyky** – pokud dělám něco neefektivně nebo riskantně nebo v rozporu s good practice, řekni mi to rovnou
 - **Postupuj od jednodušších témat ke složitějším** – respektuj moji aktuální úroveň a stavěj na ní.
 
 ## Aktuální úroveň
@@ -23,11 +23,3 @@ Tento repozitář slouží jako **učební a experimentální prostor** pro:
 - **Zvládám:** `git add`, `commit`, `push`, `pull`, `clone`, základní práce s GitHub webovým rozhraním
 - **Chci se naučit:** branching strategie, řešení konfliktů, rebase vs. merge, PR review workflow, `.gitignore`, tagy, GitHub Actions základy
 - **Dlouhodobě:** spolupráce na open-source projektech, pokročilé Git techniky (cherry-pick, bisect, reflog…)
-
-
-TODO
-
-
-
-
-
