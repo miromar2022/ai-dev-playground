@@ -23,3 +23,11 @@ Tento repozitář slouží jako **učební a experimentální prostor** pro:
 - **Zvládám:** `git add`, `commit`, `push`, `pull`, `clone`, základní práce s GitHub webovým rozhraním
 - **Chci se naučit:** branching strategie, řešení konfliktů, rebase vs. merge, PR review workflow, `.gitignore`, tagy, GitHub Actions základy
 - **Dlouhodobě:** spolupráce na open-source projektech, pokročilé Git techniky (cherry-pick, bisect, reflog…)
+
+
+TODO
+
+
+
+
+

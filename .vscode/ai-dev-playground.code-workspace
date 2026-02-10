@@ -8,6 +8,7 @@
 		"workbench.colorCustomizations": {
 
 			"titleBar.activeBackground": "#40286d"
-		}
+		},
+		"terminal.integrated.defaultProfile.windows": "Ubuntu (WSL)"
 	}
 }
