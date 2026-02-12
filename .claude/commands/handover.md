@@ -73,7 +73,7 @@
 ## Příští kroky
 
 ### Priorita 1️⃣
-1. **Vytvořit .gitignore** – definovat co se nemá trackovat
+1. **Rozšířit .gitignore** – případně doplnit další pravidla ignorování
 2. **Vytvořit README.md** – dokumentace projektu
 3. **Vyzkoušet branching**
    - Feature branch: `git checkout -b feature/something`
