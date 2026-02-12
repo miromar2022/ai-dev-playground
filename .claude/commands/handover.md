@@ -66,7 +66,7 @@
 - `gh` v WSL2 někdy má problémy s device flow authentication
 - `gh repo edit` má spoustu flagů – `--visibility` je ten správný
 - Personal access tokens mají expiraci – nezapomenout je obnovit
-- Repozitář se pushne s `gh repo create` hned – žádné manuální `git push`
+- Repozitář se automaticky nahraje s `gh repo create` – žádné manuální `git push`
 
 ---
 
