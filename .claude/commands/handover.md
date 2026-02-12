@@ -158,7 +158,7 @@ git log --oneline
 - ✅ GitHub CLI je nainstalován a funguje
 - ✅ Autentifikace je nastavena
 - ⚠️ VS Code workspace by mohl mít lepší nastavení (extensions, formáter, atd.)
-- 💡 Příští krok: Vytvořit .gitignore a README pro projekt
+- 💡 Příští krok: Zkontrolovat existující .gitignore a vytvořit README pro projekt
 
 ---
 
