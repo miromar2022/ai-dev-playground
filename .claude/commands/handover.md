@@ -106,7 +106,7 @@ ai-dev-playground/
 ├── .vscode/
 │   └── ai-dev-playground.code-workspace # VS Code workspace config
 ├── .git/                               # Git repository
-└── .gitignore                          # TODO: Vytvořit
+└── .gitignore                          # Soubor pro ignorování souborů v Git
 ```
 
 ### Remote repozitář
