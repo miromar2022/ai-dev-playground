@@ -13,7 +13,7 @@
 
 3. **Vytvoření GitHub repozitáře**
    - Vytvořili jsme repozitář `ai-dev-playground` přes `gh repo create`
-   - Pushen kód do `main` branche
+   - Pushli jsme kód do `main` branche
    - Repozitář je na: https://github.com/miromar2022/ai-dev-playground
 
 4. **Změna viditelnosti**
