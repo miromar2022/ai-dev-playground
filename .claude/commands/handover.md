@@ -13,7 +13,7 @@
 
 3. **Vytvoření GitHub repozitáře**
    - Vytvořili jsme repozitář `ai-dev-playground` přes `gh repo create`
-   - Pushen kód do `main` branche
+   - Pushli jsme kód do `main` branche
    - Repozitář je na: https://github.com/miromar2022/ai-dev-playground
 
 4. **Změna viditelnosti**
@@ -73,7 +73,7 @@
 ## Příští kroky
 
 ### Priorita 1️⃣
-1. **Vytvořit .gitignore** – definovat co se nemá trackovat
+1. **Rozšířit .gitignore** – případně doplnit další pravidla ignorování
 2. **Vytvořit README.md** – dokumentace projektu
 3. **Vyzkoušet branching**
    - Feature branch: `git checkout -b feature/something`
@@ -158,7 +158,7 @@ git log --oneline
 - ✅ GitHub CLI je nainstalován a funguje
 - ✅ Autentifikace je nastavena
 - ⚠️ VS Code workspace by mohl mít lepší nastavení (extensions, formáter, atd.)
-- 💡 Příští krok: Vytvořit .gitignore a README pro projekt
+- 💡 Příští krok: Zkontrolovat existující .gitignore a vytvořit README pro projekt
 
 ---
 
