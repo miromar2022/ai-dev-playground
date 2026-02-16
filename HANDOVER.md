@@ -5,7 +5,7 @@
 ### ✅ SESSION 1 - GitHub & CLI Setup
 1. **Kontrola VS Code workspace nastavení**
    - Zkontrolovali jsme `/vscode/ai-dev-playground.code-workspace`
-   - Workspace má základní konfiguraci (title bar barva, WSL terminal)
+   - Workspace má základní konfiguraci (title bar barva, WSL terminál)
 
 2. **Instalace GitHub CLI (gh)**
    - Nainstalovali jsme GitHub CLI v2.86.0
