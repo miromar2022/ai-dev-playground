@@ -108,7 +108,7 @@
    - Praktika: Porozumění vlastnímu kódu
 
 2. **Repository cleanup**
-   - Smazat stare/closed branche
+   - Smazat staré/closed branche
    - Verifikovat .gitignore nastavení
    - Zkontrolovat `.claude/settings.local.json` obsah
 
