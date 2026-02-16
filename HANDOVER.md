@@ -136,8 +136,8 @@ ai-dev-playground/
 ├── CLAUDE.md                           # Kontext a instrukce pro AI
 ├── .vscode/
 │   └── ai-dev-playground.code-workspace # VS Code workspace config
-├── .git/                               # Git repository
-└── .gitignore                          # Soubor pro ignorování souborů v Git
+├── .git/                               # Lokální metadata Gitu (není verzovaná součást projektu)
+└── .gitignore                          # Konfigurace ignorovaných souborů pro Git
 ```
 
 ### Remote repozitář
