@@ -200,7 +200,7 @@ git log --oneline
 - copilot/* (remote - od AI agenta)
 ```
 
-###Files Status
+### Files Status
 - `.claude/settings.local.json` - Nový, untracked (local permissions config)
 - `.claude/commands/handover.md` - Aktualizován (tato session)
 - CLAUDE.md, .vscode/*, .git/ - Standardní
