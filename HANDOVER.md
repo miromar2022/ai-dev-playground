@@ -207,7 +207,7 @@ git log --oneline
 
 ## Poznámky pro příští session
 
-- ✅ Repozitář je aktivní s регулярními PRs
+- ✅ Repozitář je aktivní s pravidelnými PRs
 - ✅ GitHub CLI je nainstalován a funguje
 - ✅ Autentifikace je nastavena + local CLI config
 - ✅ Copilot SWE agent je integrován a přispívá
