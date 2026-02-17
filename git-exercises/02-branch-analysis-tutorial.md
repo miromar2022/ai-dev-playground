@@ -315,7 +315,7 @@ git fetch origin
 - Stáhne nové commity z GitHubu
 - Aktualizuje `origin/*` větve
 - NEZMĚNÍ tvůj pracovní adresář
-- NEZMĚRUJE tvou aktuální větev
+- NEZMĚNÍ tvou aktuální větev
 
 **Rozdíl oproti `git pull`:**
 ```bash
