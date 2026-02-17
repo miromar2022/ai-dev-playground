@@ -18,6 +18,7 @@ ai-dev-playground/
 ├── CLAUDE.md                    # Instrukce pro AI asistenta
 ├── REPOSITORY_ANALYSIS.md       # Detailní analýza stavu repozitáře
 ├── BRANCH_ANALYSIS.md           # Analýza aktuální větve
+├── GIT_BRANCH_REFERENCE.md      # Rychlá referenční příručka pro větve
 ├── README.md                    # Tento soubor
 ├── git-exercises/               # Praktické Git tutoriály
 │   ├── README.md               
@@ -44,6 +45,12 @@ ai-dev-playground/
 - Neboj se dělat chyby - to je součást učení!
 
 ## 📚 Klíčové zdroje
+
+### 📖 Dokumentace a referenční příručky
+
+- **[GIT_BRANCH_REFERENCE.md](GIT_BRANCH_REFERENCE.md)** - Rychlá referenční příručka pro práci s větvemi
+- **[BRANCH_ANALYSIS.md](BRANCH_ANALYSIS.md)** - Detailní analýza aktuální větve
+- **[REPOSITORY_ANALYSIS.md](REPOSITORY_ANALYSIS.md)** - Kompletní průvodce Git koncepty
 
 ### Git Příkazy - Quick Reference
 
