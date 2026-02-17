@@ -23,7 +23,10 @@ ai-dev-playground/
 ├── git-exercises/               # Praktické Git tutoriály
 │   ├── README.md               
 │   ├── 01-git-diff-tutorial.md
-│   └── 02-branch-analysis-tutorial.md
+│   ├── 02-branch-analysis-tutorial.md
+│   ├── 03-merge-tutorial.md
+│   ├── 04-rebase-tutorial.md
+│   └── 05-conflict-resolution.md
 └── .gitignore                   # Ignorované soubory
 ```
 
@@ -38,6 +41,9 @@ ai-dev-playground/
 - **[Git Exercises](git-exercises/README.md)** - Tutoriály krok za krokem
 - Začni s **[Git Diff Tutorial](git-exercises/01-git-diff-tutorial.md)**
 - Pokračuj s **[Branch Analysis Tutorial](git-exercises/02-branch-analysis-tutorial.md)**
+- Nauč se spojovat větve: **[Merge Tutorial](git-exercises/03-merge-tutorial.md)**
+- Přepisování historie: **[Rebase Tutorial](git-exercises/04-rebase-tutorial.md)**
+- Řešení konfliktů: **[Conflict Resolution](git-exercises/05-conflict-resolution.md)**
 
 ### 3. Experimentuj!
 - Vytvoř si vlastní větev

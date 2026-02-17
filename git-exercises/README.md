@@ -35,6 +35,53 @@ Vítej v adresáři s praktickými cvičeními pro učení Gitu! 🎓
 
 ---
 
+### 3. Merge Tutorial
+**Soubor:** `03-merge-tutorial.md`  
+**Úroveň:** ⭐⭐ Mírně pokročilé  
+**Téma:** Spojování větví (merge)
+
+**Naučíš se:**
+- Co je merge a kdy ho používat
+- Rozdíl mezi fast-forward a 3-way merge
+- Používat přepínač `--no-ff`
+- Zobrazovat historii merge commitů
+- Přerušit merge, který nechceš dokončit
+
+**Časová náročnost:** 25-35 minut
+
+---
+
+### 4. Rebase Tutorial
+**Soubor:** `04-rebase-tutorial.md`  
+**Úroveň:** ⭐⭐⭐ Pokročilé  
+**Téma:** Přepisování historie (rebase)
+
+**Naučíš se:**
+- Co je rebase a jak se liší od merge
+- Interaktivní rebase (squash, reword, edit, reorder)
+- Porovnat výsledek merge vs. rebase
+- Kdy použít rebase a kdy merge (zlaté pravidlo)
+
+**Časová náročnost:** 30-45 minut
+
+---
+
+### 5. Conflict Resolution
+**Soubor:** `05-conflict-resolution.md`  
+**Úroveň:** ⭐⭐⭐ Pokročilé  
+**Téma:** Řešení merge konfliktů
+
+**Naučíš se:**
+- Proč vznikají konflikty a jak je rozpoznat
+- Jak vypadají konfliktní značky (`<<<<<<<`, `=======`, `>>>>>>>`)
+- Ručně vyřešit konflikt úpravou souboru
+- Řešit konflikty při rebase
+- Bezpečně přerušit merge nebo rebase s konfliktem
+
+**Časová náročnost:** 30-45 minut
+
+---
+
 ## 🎯 Jak používat tyto tutoriály
 
 1. **Postupuj postupně** - Začni od prvního tutoriálu a postupuj dál
@@ -44,9 +91,6 @@ Vítej v adresáři s praktickými cvičeními pro učení Gitu! 🎓
 
 ## 📋 Plánované tutoriály (brzy)
 
-- [ ] **03-merge-tutorial.md** - Spojování větví (merge)
-- [ ] **04-rebase-tutorial.md** - Přepisování historie (rebase)
-- [ ] **05-conflict-resolution.md** - Řešení merge konfliktů
 - [ ] **06-github-workflow.md** - Pull requests a code review
 - [ ] **07-git-stash.md** - Dočasné uložení změn
 - [ ] **08-git-reset-restore.md** - Vracení změn
