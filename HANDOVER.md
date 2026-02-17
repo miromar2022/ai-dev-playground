@@ -2,6 +2,50 @@
 
 ## Co jsme dělali v tomto sezení
 
+### ✅ SESSION 4 - Git Practice: Commits, Branches & PR Workflow
+**2026-02-17**
+
+1. **Repository State Analysis** ✅
+   - Komplexní audit repozitáře: branches, commits, PRs
+   - Identifikace 2 open PRs: PR #8 (Session 3 docs), PR #9 (Copilot plan)
+   - Zjištění: `temp.txt` byla upravena s datem 2026-02-17 (praktika commitů)
+
+2. **Git Commit Praktika** ✅
+   - Commit `8d2b11b`: "Add date to temp.txt and update content"
+   - Praktické cvičení: jak funguje `git add` → `git commit` → `git push`
+   - Vyzkoušeno: čtení commit historie přes `git log --oneline`
+
+3. **PR Management Workflow** 🔄
+   - Review Copilot PRs pomocí `gh pr view` a `gh pr list`
+   - Porozumění open PRs:
+     - PR #8: Session 3 dokumentace (branching, PR workflow, Git tools)
+     - PR #9: Copilot AI agentem navržené nové tutoriály (merge, rebase, conflict resolution)
+   - Rozhodnutí: Mergovat PR #8, rozhodovat o PR #9
+
+4. **Handover Skill Testing** ✅
+   - Spuštění `/handover` commandu v Claude Code
+   - Otestování interaktivního sběru informací o sessiony
+   - Příprava na aktualizaci HANDOVER.md (tato session)
+
+#### 📚 Naučili jsme se
+- **Git commit lifecycle**: `git add` → `git commit` → `git push` flow
+- **Branch management**: Čtení `git log --graph`, pochopení commit history
+- **PR management s gh CLI**: `gh pr view`, `gh pr list --state all`, PR metadata
+- **Copilot workflow integration**: Jak AI asistent navrhuje příští kroky a vytváří PRs
+
+#### ⚠️ Poznámky
+- Existuje gap mezi Session 2 HANDOVER.md (12.2) a Session 3 v branche docs/handover-session3
+- PR #9 je DRAFT - obsahuje plán na nové tutoriály (merge, rebase, conflict resolution)
+- temp.txt je stále v repozitáři - kandidát na smazání (cleanup)
+
+#### 🎯 Příští kroky
+1. Mergovat PR #8 - Session 3 dokumentace do main
+2. Rozhodování o PR #9 - schválit Copilot plán na tutoriály
+3. Cleanup: smazat temp.txt přes `git rm`
+4. Praktika: Conflict resolution & merge vs rebase
+
+---
+
 ### ✅ SESSION 1 - GitHub & CLI Setup
 1. **Kontrola VS Code workspace nastavení**
    - Zkontrolovali jsme `/vscode/ai-dev-playground.code-workspace`
@@ -183,21 +227,21 @@ git log --oneline
 
 ---
 
-## Aktuální stav (2026-02-12 - Session 2)
+## Aktuální stav (2026-02-17 - Session 4)
 
 ### Repository Status
 - **Branch:** main (aktuální)
-- **Commits:** Celkem 18 commits, poslední: `49bce71` (Merge PR #2)
-- **Merged PRs:** 2 (docs/handover + copilot/sub-pr-2)
-- **Open PRs:** 1 (Copilot repository analysis)
+- **Commits:** Celkem 9 commits (na main), poslední: `8d2b11b` (Add date to temp.txt)
+- **Merged PRs:** 7 (docs/handover, copilot/sub-pr-2, feature/handover-skill, atd.)
+- **Open PRs:** 2 (PR #8: Session 3 docs, PR #9: Copilot AI plan)
 - **Remote:** origin (GitHub - private)
 
 ### Lokální větvě
 ```
 - main (tracking origin/main) ✅
-- docs/handover (merged ✓)
-- sandbox/temp (stale - kandidát na smazání)
-- copilot/* (remote - od AI agenta)
+- docs/handover-session3 (local, PR #8 open)
+- remote/copilot/analyze-and-add-tasks (PR #9 DRAFT)
+- remote/copilot/analyze-branch (PR #7 closed)
 ```
 
 ### Files Status
@@ -221,11 +265,11 @@ git log --oneline
 
 | Metrika | Hodnota |
 |---------|---------|
-| **Total Commits** | 18 |
-| **Merged PRs** | 2 |
-| **Open PRs** | 1 |
-| **Branches** | 3 local + 4 remote |
-| **Last update** | 2026-02-12 20:12 UTC |
+| **Total Commits** | 9 (main branch) |
+| **Merged PRs** | 7 |
+| **Open PRs** | 2 |
+| **Branches** | 2 local + 4 remote |
+| **Last update** | 2026-02-17 16:43 UTC |
 | **Repository** | Private, GitHub |
 
 ---
@@ -233,7 +277,9 @@ git log --oneline
 **Sessions průběh:**
 - Session 1 (2026-02-09): Repo setup, GitHub CLI, PR creation
 - Session 2 (2026-02-12): PR merging, AI integration, branching practice
+- Session 3 (2026-02-16): Git branching, PR workflow, /handover skill creation (PR #8 - in review)
+- Session 4 (2026-02-17): Git practice - commits, branch analysis, PR management, Copilot workflow
 
-**Aktuální status:** 🚀 Repository fully operational, ready for advanced Git learning & AI collaboration
+**Aktuální status:** 🚀 Repository fully operational with active AI collaboration & learning progress
 
-**Co dělat dál:** 📋 Review PR #4 → Cleanup → README.md → Pokročilé Git techniky
+**Co dělat dál:** 📋 Merge PR #8 → Decision on PR #9 → Git cleanup (remove temp.txt) → Conflict resolution practice
