@@ -17,10 +17,12 @@ Tento repozitář slouží jako **experimentální a vzdělávací prostor** pro
 ai-dev-playground/
 ├── CLAUDE.md                    # Instrukce pro AI asistenta
 ├── REPOSITORY_ANALYSIS.md       # Detailní analýza stavu repozitáře
+├── BRANCH_ANALYSIS.md           # Analýza aktuální větve
 ├── README.md                    # Tento soubor
 ├── git-exercises/               # Praktické Git tutoriály
 │   ├── README.md               
-│   └── 01-git-diff-tutorial.md
+│   ├── 01-git-diff-tutorial.md
+│   └── 02-branch-analysis-tutorial.md
 └── .gitignore                   # Ignorované soubory
 ```
 
@@ -29,10 +31,12 @@ ai-dev-playground/
 ### 1. Přečti si základní dokumentaci
 - **[CLAUDE.md](CLAUDE.md)** - Moje cíle a jak se mnou AI pracuje
 - **[REPOSITORY_ANALYSIS.md](REPOSITORY_ANALYSIS.md)** - Kompletní průvodce Git koncepty
+- **[BRANCH_ANALYSIS.md](BRANCH_ANALYSIS.md)** - Analýza aktuální větve a jak analyzovat větve
 
 ### 2. Vyzkoušej praktická cvičení
 - **[Git Exercises](git-exercises/README.md)** - Tutoriály krok za krokem
 - Začni s **[Git Diff Tutorial](git-exercises/01-git-diff-tutorial.md)**
+- Pokračuj s **[Branch Analysis Tutorial](git-exercises/02-branch-analysis-tutorial.md)**
 
 ### 3. Experimentuj!
 - Vytvoř si vlastní větev
