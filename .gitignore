@@ -25,6 +25,9 @@ __pycache__/
 venv/
 .venv/
 
+# Claude Code
+.claude/worktrees/
+
 # Misc
 *.tmp
 *.bak
