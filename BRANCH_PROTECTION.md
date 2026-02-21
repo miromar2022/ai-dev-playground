@@ -24,7 +24,7 @@ This document explains how to enable branch protection on `main` so that **direc
 | **Require branches to be up to date** | optional | Prevents merge of stale branches |
 | **Do not allow bypassing the above settings** | ✅ | Applies the rules to admins too |
 
-5. Under **Required status checks**, search for **Validate PR** (the job name from `.github/workflows/pr-check.yml`) and add it.
+5. Under **Required status checks**, search for **Validate PR** (this is the job name defined in `.github/workflows/pr-check.yml`) and add it.
 6. Save the ruleset.
 
 ## What happens after this?
